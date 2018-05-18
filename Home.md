@@ -1,5 +1,5 @@
 # Índice 
-1. Introducción.
+[1. Introducción.](https://github.com/PatyLuPrz/demo_proyecto/wiki/1.-Introducción)
     1. Descripción de la empresa.
     2. Descripción del problema.
     3. Descripción de la propuesta.
