@@ -1,9 +1,9 @@
 # Índice 
-1. [Introducción.](https://github.com/PatyLuPrz/demo_proyecto/wiki/1.-Introducción)
-    1. Descripción de la empresa.
-    2. Descripción del problema.
-    3. Descripción de la propuesta.
-
-2. Diseño del proyecto.
-    1. Diseño de la base de datos.
-    2. Diseño de interfaces para la aplicación de escritorio.
+1. Propuesta
+    1. Antecedentes
+    2. Objetivos
+        1. Objetivo General
+        2. Objetivos Específicos
+    3. Metas
+    4. Problematica
+    5. Solcución
