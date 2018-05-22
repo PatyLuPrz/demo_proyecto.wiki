@@ -5,5 +5,5 @@
         1. Objetivo General
         2. Objetivos Específicos
     3. [Metas](https://github.com/PatyLuPrz/demo_proyecto/wiki/3.-Metas)
-    4. Problemática
-    5. Solución
+    4. [Problemática](https://github.com/PatyLuPrz/demo_proyecto/wiki/3.-Problematica)
+    5. [Solución](https://github.com/PatyLuPrz/demo_proyecto/wiki/4.-Solucion)
